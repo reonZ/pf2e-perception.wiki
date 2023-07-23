@@ -1,5 +1,5 @@
 # Blind-Fight
-Add the following 3 `RollOptions` to the feat
+Add the following 3 `RollOption` to the feat
 ```json
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:noflat-self:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:concealed:dc:0"}
@@ -7,7 +7,7 @@ Add the following 3 `RollOptions` to the feat
 ```
 
 # Methodical Debilitations
-Create an effect for the second part of the feat and add the following 4 `RollOptions` to it
+Create an effect for the second part of the feat and add the following 4 `RollOption` to it
 ```json
 {"key":"RollOption","domain":"all","option":"self:pf2perception:lesser:dc-self:0"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:standard:dc-self:0"}
