@@ -39,6 +39,7 @@ const rule = {
     option: `self:pf2perception:cover:ignore:${mount.id}`,
 }
 
+source.name += ` (${mount.name})`
 source.system.rules.push(rule)
 mountee.createEmbeddedDocuments('Item', [source])
 ``` 
