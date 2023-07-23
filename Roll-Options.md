@@ -7,7 +7,7 @@ Add the following 3 `RollOptions` to the feat
 ```
 
 # Methodical Debilitations
-Create an effect for the second effect of the feat and add the following 4 `RollOptions` to it
+Create an effect for the second part of the feat and add the following 4 `RollOptions` to it
 ```json
 {"key":"RollOption","domain":"all","option":"self:pf2perception:lesser:dc-self:0"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:standard:dc-self:0"}
