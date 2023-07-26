@@ -9,10 +9,10 @@ Add the following 3 `RollOption` to the feat
 # Methodical Debilitations
 Create an effect for the second part of the feat and add the following 4 `RollOption` to it
 ```json
-{"key":"RollOption","domain":"all","option":"self:pf2perception:lesser:dc-self:0"}
-{"key":"RollOption","domain":"all","option":"self:pf2perception:standard:dc-self:0"}
-{"key":"RollOption","domain":"all","option":"self:pf2perception:greater:dc-self:2"}
-{"key":"RollOption","domain":"all","option":"self:pf2perception:greater-prone:dc-self:2"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:lesser:ac-self:0"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:standard:ac-self:0"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:greater:ac-self:2"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:greater-prone:ac-self:2"}
 ```
 
 # Mounted Combat
