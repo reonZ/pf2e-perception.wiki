@@ -6,6 +6,15 @@ Add the following 3 `RollOption` to the feat
 {"key":"RollOption","domain":"all","option":"self:pf2perception:hidden:dc:5"}
 ```
 
+# Faerie Fire
+Create an effect and add the following 4 `RollOption` to it
+```json
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis:all"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis-self:all"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce:concealed"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed"}
+```
+
 # Methodical Debilitations
 Create an effect for the second part of the feat and add the following 4 `RollOption` to it
 ```json
