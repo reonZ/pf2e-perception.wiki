@@ -7,11 +7,9 @@ Add the following 3 `RollOption` to the feat
 ```
 
 # Faerie Fire
-Create an effect and add the following 4 `RollOption` to it
+Create an effect and add the following 2 `RollOption` to it
 ```json
-{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis-self:all"}
-{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce:concealed"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed"}
 ```
 
