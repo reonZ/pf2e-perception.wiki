@@ -47,7 +47,7 @@ Create an effect for the second part of the feat and add the following 4 `RollOp
 {"key":"RollOption","domain":"all","option":"self:pf2perception:greater-prone:ac-self:2"}
 ```
 
-# Mounted Combat
+# Mounted Combat Macro
 create a script macro with the following content
 ```js
 const uuid = 'Compendium.pf2e.other-effects.Item.9c93NfZpENofiGUp'
