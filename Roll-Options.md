@@ -10,7 +10,7 @@ Add the following 3 `RollOption` to the feat
 Create an effect and add the following 2 `RollOption` to it
 ```json
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis-self:all"}
-{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed","predicate":[{"not":"self:condition:invisible"}]}
 ```
 
 # Methodical Debilitations
