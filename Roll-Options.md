@@ -12,7 +12,7 @@ Create an effect and add the following 2 `RollOption` to it
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis-self:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed","predicate":[{"not":"self:condition:invisible"}]}
 ```
-## Macro
+## Faerie Fire Macro
 This macro will automatically find all the templates that were created by the spell `Faerie Fire` and apply the custom effect (created above) to the tokens inside the templates
 ```js
 const UUID = 'UUID_OF_THE_CUSTOM_FAERIE_FIRE_EFFECT'
