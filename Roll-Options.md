@@ -12,7 +12,7 @@ Create an effect and add the following 2 `RollOption` to it
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:seeinvis-self:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce-self:concealed","predicate":[{"not":"self:condition:invisible"}]}
 ```
-## Faerie Fire Macro
+## Faerie Fire - Macro
 This macro will automatically find all the templates that were created by the spell `Faerie Fire` and apply the custom effect (created above) to the tokens inside the templates
 ```js
 const UUID = 'UUID_OF_THE_CUSTOM_FAERIE_FIRE_EFFECT'
@@ -47,7 +47,7 @@ Create an effect for the second part of the feat and add the following 4 `RollOp
 {"key":"RollOption","domain":"all","option":"self:pf2perception:greater-prone:ac-self:2"}
 ```
 
-# Mounted Combat Macro
+# Mounted Combat - Macro
 create a script macro with the following content
 ```js
 const uuid = 'Compendium.pf2e.other-effects.Item.9c93NfZpENofiGUp'
