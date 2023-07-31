@@ -1,5 +1,5 @@
 # Blind-Fight
-Add the following 3 `RollOption` to the feat
+Add the following 4 `RollOption` to the feat
 ```json
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:noff-self:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:concealed:dc:0"}
