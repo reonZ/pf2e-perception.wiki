@@ -4,6 +4,7 @@ Add the following 3 `RollOption` to the feat
 {"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:noff-self:all"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:concealed:dc:0"}
 {"key":"RollOption","domain":"all","option":"self:pf2perception:hidden:dc:5"}
+{"key":"RollOption","domain":"all","option":"self:pf2perception:visibility:reduce:undetected","predicate":[{"or":["origin:distance:5","target:distance:5"]},{"or":[{"gte":["self:level","target:level"]},{"gte":["self:level","origin:level"]}]}]}
 ```
 
 # Faerie Fire
