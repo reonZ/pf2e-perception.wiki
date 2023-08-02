@@ -21,3 +21,28 @@ Create an effect and add the following rule elements to it
 {"key":"PF2ePerception","type":"visibility","selector":"cancel","targets":"concealed","predicate":[{"not":"self:condition:invisible"}]}
 ```
 
+### Faerie Fire (macro)
+This macro will automatically find all the templates that were created by the spell Faerie Fire and apply the custom effect (created above) to the tokens inside the templates
+```js
+const UUID = 'UUID_OF_THE_CUSTOM_FAERIE_FIRE_EFFECT'
+const api = game.modules.get('pf2e-perception').api
+const templates = canvas.scene.templates.filter(template => {
+    const { type, slug } = template.getFlag('pf2e', 'origin') ?? {}
+    return type === 'spell' && slug === 'faerie-fire'
+})
+
+const tokens = []
+for (const template of templates) {
+    const templateTokens = api.template.getTemplateTokens(template)
+    tokens.push(...templateTokens.filter(t => t.actor))
+}
+
+const source = (await fromUuid(UUID)).toObject()
+setProperty(source, 'flags.core.sourceId', UUID)
+
+for (const token of tokens) {
+    const actor = token.actor
+    const exists = actor.itemTypes.effect.some(e => e.sourceId === UUID)
+    if (!exists) await actor.createEmbeddedDocuments('Item', [source])
+}
+```
