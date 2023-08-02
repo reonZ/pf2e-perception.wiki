@@ -83,4 +83,4 @@ source.name += ` (${mount.name})`
 source.system.rules.push(rule)
 mountee.createEmbeddedDocuments('Item', [source])
 ```
-To use it, select a token and target its mount then click on the macro, it will automatically add the Effect: Mounted to the selected token actor while adding the module's rollOption which will ignore the mount from giving cover from and to the mounted actor.
+To use it, select a token and target its mount then click on the macro, it will automatically add the `Effect: Mounted` to the selected token actor while adding the module's rule element which will ignore the mount from giving cover from and to the mounted actor.
