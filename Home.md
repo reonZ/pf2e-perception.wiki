@@ -4,7 +4,7 @@ The module uses its own `Rule Element` to allow the modification of cover and vi
 
 Remember that adding anything to class, background, heritage and ancestry features/feats directly will not remain if they are reset in any way (e.g. lowering the character's level and back again), because of that, it is strongly advised to add the rule elements to world features/feats, either by making custom ones or by duplicating the system's.
 
-Here follows a list of rule elements and macros that can be useful to your world and to illustrate how it all works to make your own.
+Here follows a list of rule elements and macros that can be useful to your world and to illustrate how it all works.
 
 ## Blind Fight
 Add the following rule elements to the feat
@@ -45,4 +45,41 @@ for (const token of tokens) {
     const exists = actor.itemTypes.effect.some(e => e.sourceId === UUID)
     if (!exists) await actor.createEmbeddedDocuments('Item', [source])
 }
+```
+
+## Methodical Debilitations
+Create an effect for the second part of the feat and add the following rule elements to it
+```json
+{"key":"PF2ePerception","type":"cover","selector":"ac","targets":["lesser","standard"],"value":0}
+{"key":"PF2ePerception","type":"cover","selector":"ac","targets":["greater","greater-prone"],"value":2}
+```
+
+## Mounted Combat (macro)
+create a script macro with the following content
+```js
+const uuid = 'Compendium.pf2e.other-effects.Item.9c93NfZpENofiGUp'
+const mountee = canvas.tokens.controlled[0]?.actor
+const mount = game.user.targets.first()
+
+if (!mountee || !mount) {
+    ui.notifications.error('You must select a token and target its mount.')
+}
+
+const exist = mountee.itemTypes.effect.find(i => i.sourceId === uuid)
+if (exist) {
+    exist.delete()
+    return
+}
+
+const source = (await fromUuid(uuid)).toObject()
+const rule = {
+  "key": "PF2ePerception",
+  "type": "cover",
+  "selector": "ignore",
+  "targets": mount.id
+}
+
+source.name += ` (${mount.name})`
+source.system.rules.push(rule)
+mountee.createEmbeddedDocuments('Item', [source])
 ```
