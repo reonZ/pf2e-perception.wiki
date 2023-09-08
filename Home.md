@@ -6,6 +6,12 @@ Remember that adding anything to class, background, heritage and ancestry featur
 
 Here follows a list of rule elements and macros that can be useful to your world and to illustrate how it all works.
 
+## Aim-Aiding Rune
+add the following rule element
+```json
+{"key":"PF2ePerception","type":"cover","selector":"ignored","targets":"allies"}
+```
+
 ## Blind Fight
 Add the following rule elements to the feat
 ```json
