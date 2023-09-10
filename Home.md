@@ -24,7 +24,7 @@ Add the following rule elements to the feat
 ## Deny Advantage
 Add the following rule element to the feat
 ```json
-{"key":"PF2ePerception","type":"visibility","selector":"noff","predicate":[{"or":[{"gte":["self:level","target:level"]},{"gte":["self:level","origin:level"]}]}]}
+{"key":"PF2ePerception","type":"visibility","selector":"noff","predicate":[{"gte":["self:level","origin:level"]}]}
 ```
 
 ## Faerie Fire
