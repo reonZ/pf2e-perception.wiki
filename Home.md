@@ -21,6 +21,12 @@ Add the following rule elements to the feat
 {"key":"PF2ePerception","type":"visibility","affects":"other","selector":"reduce","targets":"undetected","predicate":[{"or":["target:distance:5","origin:distance:5"]},{"or":[{"gte":["self:level","target:level"]},{"gte":["self:level","origin:level"]}]}]}
 ```
 
+## Deny Advantage
+Add the following rule element to the feat
+```json
+{"key":"PF2ePerception","type":"visibility","selector":"noff","predicate":[{"or":[{"gte":["self:level","target:level"]},{"gte":["self:level","origin:level"]}]}]}
+```
+
 ## Faerie Fire
 Create an effect and add the following rule elements to it
 ```json
