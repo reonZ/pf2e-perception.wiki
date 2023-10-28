@@ -329,6 +329,13 @@ ruleElement: {
      * @returns { any } the existing value
      */
     getPerception,
+    /**
+     * @param { PerceptionRules } perception
+     * @param { 'origin' | 'target' } affects
+     * @param { 'visibility' | 'cover' } type
+     * @param { any } value - the current value
+     * @returns { any } the updated value using the perception rule elements
+     */
     updateFromPerceptionRules,
 }
 ```
