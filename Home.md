@@ -15,7 +15,7 @@ add the following rule element
 ## Alchemist Googles
 add the following rule element to the item
 ```json
-{"key":"PF2ePerception","type":"cover","selector":"cancel","targets":"lesser","affects":"other","predicate": "item:group:bomb","item:trait:alchemical"]}
+{"key":"PF2ePerception","type":"cover","selector":"cancel","targets":"lesser","affects":"other","predicate":["item:group:bomb","item:trait:alchemical"]}
 ```
 
 ## Blind Fight
