@@ -33,6 +33,12 @@ Add the following rule element to the feat
 {"key":"PF2ePerception","type":"visibility","selector":"noff","predicate":[{"gte":["self:level","origin:level"]}]}
 ```
 
+## Encroaching Presence
+Add the following rule element to an effect you made for the **Moderate Backlash**
+```json
+{"key":"PF2ePerception","type":"visibility","affects":"other","selector":"set","targets":"observed","value":"concealed"}
+``` 
+
 ## Faerie Fire
 Create an effect and add the following rule elements to it
 ```json
