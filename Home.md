@@ -130,7 +130,7 @@ check: {
      * @param {string[]} [extraOptions]
      * @returns {number} '0' means no check
      */
-    getFlatCheckDc: (originToken: any, targetToken: any, extraOptions?: any[]) => any
+    getFlatCheckDc
 }
 ```
 
