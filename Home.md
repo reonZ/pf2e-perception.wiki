@@ -127,8 +127,8 @@ check: {
      * Retrieve the DC value if 'originToken' were to attack 'targetToken'
      * @param { Token | TokenDocument } originToken
      * @param { Token | TokenDocument } targetToken
-     * @param {string[]} [extraOptions]
-     * @returns {number} '0' means no check
+     * @param { string[] } [extraOptions]
+     * @returns { number } '0' means no check
      */
     getFlatCheckDc
 }
