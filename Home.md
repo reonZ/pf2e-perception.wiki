@@ -122,6 +122,19 @@ game.modules.get('pf2e-perception').api
 ```
 
 ```js
+check: {
+    /**
+     * Retrieve the DC value if 'originToken' were to attack 'targetToken'
+     * @param { Token | TokenDocument } originToken
+     * @param { Token | TokenDocument } targetToken
+     * @param {string[]} [extraOptions]
+     * @returns {number} '0' means no check
+     */
+    getFlatCheckDc: (originToken: any, targetToken: any, extraOptions?: any[]) => any
+}
+```
+
+```js
 geometry: {
     /**
      * clears all the debug lines present on the canvas
